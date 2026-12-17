@@ -78,10 +78,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 const allTabContents = document.querySelectorAll('.tab-content');
 
                 // Remove active class from all buttons and contents
-                allTabBtns.forEach(btn => btn.classList.remove('active'));
+                allTabBtns.forEach(b => b.classList.remove('active'));
+                allTabContents.forEach(content => content.classList.remove('active'));
 
-                // Add active class to clicked button and corresponding content
-                this.classList.add('active');
                 // Add active class to clicked button and corresponding content
                 this.classList.add('active');
                 const tabContent = document.getElementById(tabId);
